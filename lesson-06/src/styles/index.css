@@ -123,3 +123,12 @@ body {
 .movie-list + .toolbar {
   margin-top: 48px;
 }
+
+.genres-page__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; }
+.genre-card { display: flex; flex-direction: column; gap: 4px; padding: 24px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+.genre-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.genre-card span { color: var(--muted); }
+.movie-page__navigation { display: flex; justify-content: space-between; align-items: center; width: 100%; margin-top: 24px; }
+.genres-nav { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+.movie-nav { display: flex; justify-content: space-between; gap: 16px; width: 100%; margin-bottom: 16px; }
+.movie-nav__link { color: var(--accent); font-weight: 500; }

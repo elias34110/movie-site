@@ -30,6 +30,7 @@ function MovieList({ title, movies }) {
               poster={movie.poster}
               available={movie.available}
               cast={getCast(movie.id)}
+              id={movie.id}
             />
           ))}
         </div>
